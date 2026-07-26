@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontEnd store</title>
+    <link rel="stylesheet" href="css\normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&family=Noto+Sans+Grantha&family=Staatliches&family=Supermercado+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css\style.css">
+</head>
+
+<body>
+    <header class="header"> <!--BLoque-->
+        <!-- En todos los sitios web el logotipo debe llevarte a la pagina principal -->
+        <a href="index.html">
+            <img class="header__logo" src="img/logo.png" alt="Logotipo">
+        </a>
+    </header>
+    <nav class="navegacion">
+        <a class="navegacion__enlace " href="index.html">Tienda</a>
+        <a class="navegacion__enlace navegacion__enlace--activo" href="nosotros.html">Nosotros</a>
+        <!-- se movio la clase enlace activo para que estuviera activo en nosotros  -->
+    </nav>
+
+    <main class="contenedor">
+        <h1>Sobre Nosotros</h1>
+        <div class="nosotros">
+            <div class="nosotros__contenido">
+                <p> Curabitur elementum, metus nec sodales euismod, felis lorem mattis nibh, quis placerat ante metus
+                    eget
+                    leo. Nullam eu nulla sapien. Nam eget nulla at dolor mattis convallis. Sed at gravida turpis, vel
+                    pretium risus. Sed fringilla velit quis sem pellentesque ultricies. Nullam turpis ipsum, laoreet ut
+                    cursus sed, eleifend ut mi. Morbi aliquam ut risus nec consectetur. Mauris rhoncus dictum ex eu
+                    porta.
+                    Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean quis
+                    ultrices est, sit amet tristique nunc. Phasellus tempus viverra massa.</p>
+
+                <p>
+                    Curabitur vel justo purus. Nulla facilisi. Donec bibendum accumsan ipsum sit amet blandit. Ut
+                    ultricies
+                    pellentesque ligula, vel sodales lacus eleifend in. In tempor, turpis sed eleifend efficitur, justo
+                    felis mollis lacus, sed porttitor lectus odio eget ante. Fusce at nisl quis mi laoreet tristique nec
+                    vel
+                    ante. Donec vel ipsum erat. Curabitur nec auctor elit.
+                </p>
+            </div>
+            <img class="nosotros__imagen" src="img/nosotros.jpg" alt="imagen de nosotros">
+        </div>
+      </main>
+
+<section class="contenedor comprar">   
+
+      <h2 class="comprar__titulo">¿Porqué comprar con nosotros?</h2>
+     <div class="bloques">
+           <div class="bloque">
+            <img class="bloque__imagen" src="img/icono_1.png" alt="Porque comprar">
+            <h3 class="bloque__titulo">El mejor precio</h3>
+            <p>
+                 Curabitur vel justo purus. Nulla facilisi. Donec bibendum accumsan ipsum sit amet blandit. Ut
+                    ultricies
+            </p>
+           </div> <!--.bloque-->
+             <div class="bloque">
+            <img class="bloque__imagen" src="img/icono_2.png" alt="Porque comprar">
+            <h3 class="bloque__titulo">Para devs</h3>
+            <p>
+                 Curabitur vel justo purus. Nulla facilisi. Donec bibendum accumsan ipsum sit amet blandit. Ut
+                    ultricies
+            </p>
+           </div> <!--.bloque-->
+             <div class="bloque">
+            <img class="bloque__imagen" src="img/icono_3.png" alt="Porque comprar">
+            <h3 class="bloque__titulo">Envío gratis</h3>
+            <p>
+                 Curabitur vel justo purus. Nulla facilisi. Donec bibendum accumsan ipsum sit amet blandit. Ut
+                    ultricies
+            </p>
+           </div> <!--.bloque-->
+             <div class="bloque">
+            <img class="bloque__imagen" src="img/icono_4.png" alt="Porque comprar">
+            <h3 class="bloque__titulo">La mejor calidad</h3>
+            <p>
+                 Curabitur vel justo purus. Nulla facilisi. Donec bibendum accumsan ipsum sit amet blandit. Ut
+                    ultricies
+            </p>
+           </div> <!--.bloque-->
+     </div><!--.bloques-->
+
+</section>
+
+    <footer class="footer">
+        <p class="footer__texto">Front End Store - Todos los derechos reservados 2026</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontEnd store</title>
+    <link rel="stylesheet" href="css\normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&family=Noto+Sans+Grantha&family=Staatliches&family=Supermercado+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css\style.css">
+</head>
+
+<body>
+    <header class="header"> <!--BLoque-->
+        <!-- En todos los sitios web el logotipo debe llevarte a la pagina principal -->
+        <a href="index.html">
+            <img class="header__logo" src="img/logo.png" alt="Logotipo">
+        </a>
+    </header>
+    <nav class="navegacion">
+        <a class="navegacion__enlace navegacion__enlace--activo" href="index.html">Tienda</a>
+        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+    </nav>
+
+    <main class="contenedor">
+        <h1>ReactJS</h1>
+        <DIV class="camisa">
+            <img class="camisa__imagen" src="img/3.jpg" alt="Imagen del producto">
+            <div class="contenido__contenido  ">
+                <p> Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean quis
+                    ultrices est, sit amet tristique nunc. Phasellus tempus viverra massa
+                </p>
+                <form class="formulario">
+                    <select class="formulario__campo">
+                        <option selected disabled>--Seleccionar Talla--</option>
+                        <option>Chica</option>
+                        <option>Mediana</option>
+                        <option>Grande</option>
+                    </select>
+                    <input class="formulario__campo" type="number" placeholder="cantidad" min="1">
+                    <input class="formulario__submit" type="submit" value="Agregar al carrito">
+                </form>
+            </div>
+        </DIV>
+    </main>
+    <footer class="footer">
+        <p class="footer__texto">Front End Store - Todos los derechos reservados 2026</p>
+    </footer>
+
+</body>
+
+</html>
